@@ -26,4 +26,4 @@
 ## İletişim / Contact
 
 - 📫 E-posta: basoglunilay9@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/nilay
+- 💼 LinkedIn: 
