@@ -25,5 +25,5 @@
 
 ## İletişim / Contact
 
-- 📫 E-posta: **EKLE: e-posta adresin**
-- 💼 LinkedIn: **EKLE: LinkedIn linkin**
+- 📫 E-posta: basoglunilay9@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/nilay
